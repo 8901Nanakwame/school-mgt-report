@@ -1,0 +1,32 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\grade_type;
+use App\Models\User;
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use Spatie\Permission\Models\Role;
+use Spatie\Permission\Models\Permission;
+
+
+class RoleSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        //
+Role::create(['name'=>'admin']);
+Role::create(['name'=>'teacher']);
+Role::create(['name'=>'JHS']);
+Role::create(['name'=>'upper_primary']);
+Role::create(['name'=>'lower_primary']);
+
+
+
+     
+        
+    }
+}
